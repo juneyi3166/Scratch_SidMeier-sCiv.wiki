@@ -35,4 +35,14 @@
 
 ## Implement/explanation
 
-  
+  ### Main idea
+
+    - set a x and y coordinates for floors
+    - make 285 copies of floor
+
+  ### What does this code do?
+
+    1. when flag is clicked
+    2. switch custom to land, then hide
+    3. set x for floor to -225 and y for floor to 175 then go to (-225, 175)
+    4. create 285 clones of floor
