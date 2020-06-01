@@ -6,6 +6,8 @@
 
 ## Land
 
+
+
   - Land is where settlers build the city
   - Land is how basic units travel
   - Land is where buildings are built
@@ -27,4 +29,8 @@
 ## Code #1
 
 ### The Code: 
+  ![Landscape_Code1](https://github.com/juneyi3166/Scratch_SidMeier-sCiv/blob/master/Land_Code1.PNG)
+
+## Implement/explanation
+
   
