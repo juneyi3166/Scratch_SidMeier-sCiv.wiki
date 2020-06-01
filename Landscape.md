@@ -6,13 +6,15 @@
 
 ## Land
 
-
+![Landscape_Custom_land](https://github.com/juneyi3166/Scratch_SidMeier-sCiv/blob/master/Land_Costum_land.PNG)
 
   - Land is where settlers build the city
   - Land is how basic units travel
   - Land is where buildings are built
 
 ## Water
+
+![Landscape_Custom_water](https://github.com/juneyi3166/Scratch_SidMeier-sCiv/blob/master/Land_Costum_water.PNG)
 
   - Basic unit cannot cross water
   - buildings cannot be built on water
