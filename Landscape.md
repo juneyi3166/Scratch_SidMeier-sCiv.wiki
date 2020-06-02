@@ -86,6 +86,6 @@
     5. Else, change it to land
     6. Place floor to (x for floor, y for floor)
     7. Set floor id by dividing x for floor and y for floor by 25 (example, if x for floor is 100 and y for floor is 100, 
-then id is 100/25 = 4, so id = 4 4)
+    then id is 100/25 = 4, so id = 4 4)
     8. Show the cloned floor
     9. Change x for floor by 25
