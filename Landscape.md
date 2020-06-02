@@ -56,7 +56,7 @@
 
   ### Main idea
 
-    - Ff x for floor is bigger than 225, change y for floor by -25 and set x for floor to -225
+    - If x for floor is bigger than 225, change y for floor by -25 and set x for floor to -225
 
   ### What does this code do?
 
